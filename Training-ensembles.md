@@ -33,3 +33,5 @@ By brute force enumeration of all possible ensembles, the exhaustive method is g
 
 	     --ncpu : (optional) Number of parallel processes to use. The default is  to use all
 	       available cores.
+
+**--input**: Example input can be found [here](https://github.com/rvswift/EB/blob/master/data/andr_merged.csv), and is described in greater detail [here](https://github.com/rvswift/EB/wiki/Input).
