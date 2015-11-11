@@ -4,19 +4,26 @@ Welcome to the EB wiki!
 The ensemble builder application encodes 3 knowledge-based methods that enumerate and select ensembles optimized for virtual screening performance. Additionally, ensemble builder can generate training and test sets and analyze the classification performance using Receiver Operating Characteristic (ROC) based metrics. 
 
 ###Workflow###
+Basic usage follows these steps:
+
 1. [Split input into training and test sets](Create training and test sets).
-2. [Use the training set to train ensembles](Training ensembles)
-3. [Evaluate the performance of the trained ensembles: validation](Analyzing ensemble performance)
-4. Use the trained ensemble to perform a prospective screen
+
+2. [Use the training set to train ensembles](Training ensembles).
+
+3. [Evaluate the performance of the trained ensembles: validation](Analyzing ensemble performance).
+
+4. Use the trained ensemble to perform a prospective screen.
 
 ###Topics###
-[Installation](https://github.com/rvswift/EB#installation)
+The links below cover different aspects of using the application.
 
-[Basic usage](https://github.com/rvswift/EB#usage)
+*[Installation](https://github.com/rvswift/EB#installation)
 
-[Input](Input)
+*[Basic usage](https://github.com/rvswift/EB#usage)
 
-[Creating training and test sets](Creating training and test sets)
+*[Input](Input)
+
+*[Creating training and test sets](Creating training and test sets)
 
 [Training ensembles](Training ensembles)
 
