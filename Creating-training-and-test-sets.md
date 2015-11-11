@@ -36,7 +36,7 @@ The "splitter" mode of the ensemble builder application randomly splits a larger
 If splitter is run without specifying values for the **--training_fraction** or **--decoy_to_active** flags, actives in the **--input** set will randomly be split and the decoy to active ratio in the **--input** set will be preserved.
 
 ###Example
-The example input file [here] (https://github.com/rvswift/EB/blob/master/data/andr_merged.csv) contains 112 active and 12681 inactive compounds, giving a decoy to active ratio of ~56. Running ensemble builder in the splitter mode with default values for the --training_fraction and --decoy_to_active flags:
+The example input file, [input.csv] (https://github.com/rvswift/EB/blob/master/data/andr_merged.csv), contains 112 active and 12681 inactive compounds, giving a decoy to active ratio of ~56. Running ensemble builder in the splitter mode with default values for the --training_fraction and --decoy_to_active flags:
 
 `ensemblebuilder splittter --input input.csv`
 
