@@ -35,3 +35,5 @@ By brute force enumeration of all possible ensembles, the exhaustive method is g
 	       available cores.
 
 **--input**: Example input can be found [here](https://github.com/rvswift/EB/blob/master/data/andr_merged.csv), and is described in greater detail [here](https://github.com/rvswift/EB/wiki/Input).
+
+**--outname**: Output CSV files are generated, each of which contains the composition of an optimally performing ensemble at a given size. The name specified is the prefix of these files. For example, if --outname is set to "exh," then the best performing ensembles of size 1 through 3 will be written to the files exh_1_queries.csv, exh_2_queries.csv, exh_3_queries.csv.
