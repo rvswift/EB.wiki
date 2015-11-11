@@ -40,4 +40,6 @@ By brute force enumeration of all possible ensembles, the exhaustive method is g
 
 **--ensemble_size**: Optimally performing ensembles up to the value given by --ensemble_size will be determined. For example, if --ensemble_size is set to 5, then optimally performing ensembles of size 1, 2, 3, 4, and 5 will be determined. 
 
-**--fpf**: Ensembles are selected by optimizing a classification performance metric based on the [Receiver Operating Characteristic (ROC) curve](https://en.wikipedia.org/wiki/Receiver_operating_characteristic). If the --fpf flag is set to "1," the ensemble that yields the largest AUC, or area under the ROC curve, will be selected at each size. If the --fpf flag is set to a value less than 1, the ensemble that yields the largest ROC enrichment factor at the specified fpf will be selected. The ROC enrichment (EF) is given EF = TPF/FPF
+**--fpf**: Ensembles are selected by optimizing a classification performance metric based on the [Receiver Operating Characteristic (ROC) curve](https://en.wikipedia.org/wiki/Receiver_operating_characteristic). If the --fpf flag is set to "1," the ensemble that yields the largest AUC, or area under the ROC curve, will be selected at each size. If the --fpf flag is set to a value less than 1, the ensemble that yields the largest ROC enrichment factor at the specified fpf will be selected. The ROC enrichment (EF) is given EF = TPF/FPF.
+
+**--ncpu**: Split the calculation across this many processors. 
