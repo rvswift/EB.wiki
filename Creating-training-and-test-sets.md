@@ -40,4 +40,4 @@ The example input file [here] (https://github.com/rvswift/EB/blob/master/data/an
 
 `ensemblebuilder splittter --input input.csv`
 
-produces [training_set.csv]() and [test_set.csv](), which each contain 112 active compounds and 6,272 inactive or decoy compounds and have decoy to active ratios of ~56. If you perform the example yourself, the compounds in the training and test sets will be different, since the active and decoy selection is random. However, the numbers of active and decoy compounds in each set should be the same.  
+produces [training_set.csv](https://github.com/rvswift/EB/blob/master/data/test_set.csv) and [test_set.csv](https://github.com/rvswift/EB/blob/master/data/training_set.csv), which each contain 112 active compounds and 6,272 inactive or decoy compounds and have decoy to active ratios of ~56. If you perform the example yourself, the compounds in the training and test sets will be different, since the active and decoy selection is random. However, the numbers of active and decoy compounds in each set should be the same.  
