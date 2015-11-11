@@ -12,7 +12,7 @@ Typical use follows these steps:
 
 3. [Use the test set to evaluate the performance of the trained ensembles](Analyzing ensemble performance).
 
-4. Use the trained ensemble to perform a prospective screen.
+4. Use the vetted, trained ensemble to perform a prospective screen.
 
 ###Topics###
 The links below cover different aspects of using the application.
