@@ -23,4 +23,4 @@ The "splitter" mode of the ensemble builder application randomly splits a larger
          --decoy_to_active : (optional) The decoy to active ratio to establish in the  training and validation
           sets. Defaults to maintain the input file ratio.
 
-**input**: Example input can be found [here] (https://github.com/rvswift/EB/blob/master/data/andr_merged.csv), and is described in greater detail [here] (https://github.com/rvswift/EB/wiki/Input
+**input**: Example input can be found [here] (https://github.com/rvswift/EB/blob/master/data/andr_merged.csv), and is described in greater detail [here] (https://github.com/rvswift/EB/wiki/Input)
