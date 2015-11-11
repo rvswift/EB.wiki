@@ -4,7 +4,7 @@ Welcome to the EB wiki!
 The ensemble builder application encodes 3 knowledge-based methods that enumerate and select ensembles optimized for virtual screening performance. Additionally, ensemble builder can generate training and test sets and analyze the classification performance using Receiver Operating Characteristic (ROC) based metrics. 
 
 ###Workflow###
-Basic usage follows these steps:
+Typical use follows these steps:
 
 1. [Split input into training and test sets](Create training and test sets).
 
