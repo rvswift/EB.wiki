@@ -10,6 +10,7 @@ Once the application has been successfully installed, the basic workflow is as f
 3. [Evaluate the performance of the trained ensembles: validation](Analyzing ensemble performance)
 4. Use the trained ensemble to perform a prospective screen
 
+###Topics###
 The links below describe various aspects of installing and running the application.
 [Installation](https://github.com/rvswift/EB#installation)
 
