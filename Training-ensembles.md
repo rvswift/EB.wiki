@@ -6,3 +6,5 @@ When a subset of _k_ items is selected from a larger set of _N_ items, the numbe
 * Slow heuristic: The performance of each ensemble is considered individually, and the best performer becomes the first ensemble member. Next, the remaining receptor conformations are added, in turn, forming a series of two-membered ensembles, and the best performer is retained. The process is repeated until all receptor conformations have been added to the ensemble. The slow heuristic method scales as _O(N<sup>2</sup>)_.
 
 * Fast heuristic: The performance of each ensemble is considered individually, and the best performer becomes the first ensemble member. Ensembles of increasing size are then constructed by merging conformations of successively decreasing performance. The fast heuristic method scales as _O(N)_.
+
+###The exhaustive method
