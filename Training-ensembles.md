@@ -36,4 +36,8 @@ By brute force enumeration of all possible ensembles, the exhaustive method is g
 
 **--input**: Example input can be found [here](https://github.com/rvswift/EB/blob/master/data/andr_merged.csv), and is described in greater detail [here](https://github.com/rvswift/EB/wiki/Input).
 
-**--outname**: Output CSV files are generated, each of which contains the composition of an optimally performing ensemble at a given size. The name specified is the prefix of these files. For example, if --outname is set to "exh," then the best performing ensembles of size 1 through 3 will be written to the files exh_1_queries.csv, exh_2_queries.csv, exh_3_queries.csv.
+**--outname**: CSV files that contain the composition of an optimally performing ensemble at a given size are produced. The names of these files have the form "prefix_#\_queries.csv". The --outname flag provides the prefix field, and _#_ is given by the ensemble size. For example, if --outname is set to "exh," then the best performing ensembles of size 1 through 3 will be written to the files exh_1_queries.csv, exh_2_queries.csv, exh_3_queries.csv.
+
+**--ensemble_size**: Optimally performing ensembles up to the value given by --ensemble_size will be determined. For example, if --ensemble_size is set to 5, then optimally performing ensembles of size 1, 2, 3, 4, and 5 will be determined. 
+
+**--fpf**: Ensembles are selected by optimizing a classification performance metric based on the [Receiver Operating Characteristic (ROC) curve](https://en.wikipedia.org/wiki/Receiver_operating_characteristic). If the --fpf flag is set to "1," the ensemble that yields the largest AUC, or area under the ROC curve, will be selected at each size. If the --fpf flag is set to a value less than 1, the ensemble that yields the largest ROC enrichment factor at the specified fpf will be selected. The ROC enrichment (EF) is given EF = TPF/FPF
