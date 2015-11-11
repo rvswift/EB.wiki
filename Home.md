@@ -6,7 +6,7 @@ The ensemble builder application encodes 3 knowledge-based methods that enumerat
 ###Workflow###
 Typical use follows these steps:
 
-1. [Split input into training and test sets](Create training and test sets).
+1. [Split input into training and test sets](Creating training and test sets).
 
 2. [Use the training set to train ensembles](Training ensembles).
 
