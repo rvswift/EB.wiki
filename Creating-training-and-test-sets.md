@@ -18,9 +18,19 @@ The "splitter" mode of the ensemble builder application randomly splits a larger
           receptor_1 through receptor_N are docking scores.
 
          --training_fraction : (optional) The fraction of input active molecules allocated to the training set,
-          e.g. 0.40. Defaults to allocate half to the training set.
+          e.g. 0.50. Defaults to allocate half to the training set.
 
          --decoy_to_active : (optional) The decoy to active ratio to establish in the  training and validation
           sets. Defaults to maintain the input file ratio.
 
-**input**: Example input can be found [here] (https://github.com/rvswift/EB/blob/master/data/andr_merged.csv), and is described in greater detail [here] (https://github.com/rvswift/EB/wiki/Input)
+**--input**: Example input can be found [here] (https://github.com/rvswift/EB/blob/master/data/andr_merged.csv), and is described in greater detail [here] (https://github.com/rvswift/EB/wiki/Input).
+
+**--training_fraction**: The application randomly selects this fraction of actives from the **--input** set and allocates them to the training set. The remaining actives are allocated to the test set.
+
+**--decoy_to_active**: Each active selected is paired with a number of decoy, or inactive, molecules determined by this flag. For example, if a value of 10 is specified, then 10 inactive compounds will be paired with each active. 
+
+**output**: Two files are produced:
+* training_set.cv
+* test_set.csv
+
+If splitter is run without specifying values for the **--training_fraction** or **--decoy_to_active** flags, actives in the **--input** set will randomly be split and the decoy to active ratio in the **--input** set will be preserved.
