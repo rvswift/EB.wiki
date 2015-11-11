@@ -5,7 +5,7 @@ The ensemble builder application encodes 3 knowledge-based methods that enumerat
 
 [Installation](https://github.com/rvswift/EB#installation)
 
-[Basic Usage](https://github.com/rvswift/EB#usage)
+[Basic usage](https://github.com/rvswift/EB#usage)
 
 [Input](Input)
 
