@@ -32,3 +32,12 @@ The slow heuristic method solves the ensemble selection problem recursively. The
 **--fpf**: (Optional) Ensembles are selected by optimizing a classification performance metric based on the Receiver Operating Characteristic (ROC) curve. If the --fpf flag is set to "1," the ensemble that yields the largest AUC, or area under the ROC curve, will be selected at each size. If the --fpf flag is set to a value less than 1, the ensemble that yields the largest ROC enrichment factor at the specified fpf will be selected. The ROC enrichment (EF) is given EF = TPF/FPF. If a value is not specified, the application will use the smallest defined FPF.
 
 ####Example
+To generate ensembles of size 1 through 2, optimized to produce the largest EF at a false positive fraction of 0.01, run the following command.
+
+ensemblebuilder slowheuristic --input training_set.cv --outname sh --ensemble_size 3 --fpf 0.01
+If the command above is run with the example training set found here, which contains docking scores from 10 receptor conformations, 2 files (sh_1_queries.csv, and sh_2_queries.csv) should be produced.
+
+exh_1_queries.csv: receptor_8
+exh_2_queries.csv: receptor_8, receptor_2
+
+Each file contains the receptor conformations that produce the largest EF at a FPF of 0.01 of the indicated size. For example, of the 45 possible two-membered ensembles (10 choose 2), receptor_8 and receptor_2 make up the two-membered ensemble that produces the largest EF at a  value when the training set is screened.
