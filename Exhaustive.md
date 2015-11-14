@@ -40,10 +40,10 @@ To generate ensembles of size 1 through 3, optimized to produce the largest AUC,
 
     ensemblebuilder exhaustive --input training_set.cv --outname exh --ensemble_size 5 --fpf 1 --ncpu 2
 
-If the command above is run with the example training set found [here](https://github.com/rvswift/EB/blob/master/data/training_set.csv), three files (exh_1_queries.csv, exh_2_queries.csv, and exh_3_queries.csvfollowing) should be produced. 
+If the command above is run with the example training set found [here](https://github.com/rvswift/EB/blob/master/data/training_set.csv), which contains docking scores from 10 receptor conformations, three files (exh_1_queries.csv, exh_2_queries.csv, and exh_3_queries.csvfollowing) should be produced. 
 
 * **exh_1_queries.csv**: receptor_8
 * **exh_2_queries.csv**: receptor_8, receptor_2
 * **exh_3_queries.csv**: receptor_10, receptor_8, receptor_2
 
-Each file contains the receptor conformations that produce the largest AUC value of the indicated size. For example, receptor_8 and receptor_2 make up the two-membered ensemble that returns the largest AUC value when the training set is screened. 
+Each file contains the receptor conformations that produce the largest AUC value of the indicated size. For example, of the 45 possible two-membered ensembles (10 choose 2), _receptor_8_ and _receptor_2_ make up the two-membered ensemble that produces the largest AUC value when the training set is screened. 
