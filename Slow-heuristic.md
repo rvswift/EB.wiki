@@ -20,3 +20,15 @@ The slow heuristic method solves the ensemble selection problem recursively. The
 	    --fpf : (optional) Rank ensembles by the number of unique active molecules found
 	      above the specified value. Ensembles will be ranked by AUC if a value     of '1'
 	      is given. The default is to use the smallest defined false positive fraction.
+
+####Command Line Flags
+
+**--input**: (Required) Example input can be found here, and is described in greater detail here.
+
+**--outname**: (Required) CSV files that contain the composition of an optimally performing ensemble at a given size are produced. The names of these files have the form "prefix_#_queries.csv". The --outname flag provides the prefix field, and # is given by the ensemble size. For example, if --outname is set to "exh," then the best performing ensembles of size 1 through 3 will be written to the files exh_1_queries.csv, exh_2_queries.csv, exh_3_queries.csv.
+
+**--ensemble_size**: (Required) Optimally performing ensembles up to the value given by --ensemble_size will be determined. For example, if --ensemble_size is set to 5, then optimally performing ensembles of size 1, 2, 3, 4, and 5 will be determined.
+
+**--fpf**: (Optional) Ensembles are selected by optimizing a classification performance metric based on the Receiver Operating Characteristic (ROC) curve. If the --fpf flag is set to "1," the ensemble that yields the largest AUC, or area under the ROC curve, will be selected at each size. If the --fpf flag is set to a value less than 1, the ensemble that yields the largest ROC enrichment factor at the specified fpf will be selected. The ROC enrichment (EF) is given EF = TPF/FPF. If a value is not specified, the application will use the smallest defined FPF.
+
+####Example
