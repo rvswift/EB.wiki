@@ -46,4 +46,4 @@ If the command above is run with the example training set found [here](https://g
 * **exh_2_queries.csv**: receptor_8, receptor_2
 * **exh_3_queries.csv**: receptor_10, receptor_8, receptor_2
 
-Each file contains the receptor conformations that produce the largest AUC value of the indicated ensemble size. For example, receptor_8 and receptor_2 make up the two-membered ensemble that returns the largest AUC value when the training set is screened. 
+Each file contains the receptor conformations that produce the largest AUC value of the indicated size. For example, receptor_8 and receptor_2 make up the two-membered ensemble that returns the largest AUC value when the training set is screened. 
