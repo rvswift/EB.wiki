@@ -35,5 +35,15 @@ The exhaustive method solves the [ensemble selection problem](https://github.com
 
 **--ncpu**: (Optional) Split the calculation across this many processors. If a value is not specified, the application is greedy and will run on all processors. 
 
-###Exhaustive Example
-An example training set can be found [here]() Running ensemble builder in the splitter mode with default values for the --training_fraction and --decoy_to_active flags
+###Example
+To generate ensembles of size 1 through 3, optimized to produce the largest AUC, using two cpus, run the following command. 
+
+    ensemblebuilder exhaustive --input training_set.cv --outname exh --ensemble_size 5 --fpf 1 --ncpu 2
+
+If the command above is run with the example training set found [here](https://github.com/rvswift/EB/blob/master/data/training_set.csv), three files (exh_1_queries.csv, exh_2_queries.csv, and exh_3_queries.csvfollowing) should be produced. These files contain the receptor conformations that form the ensemble that produces the largest AUC value of a given size with the following contents.
+
+* **exh_1_queries.csv**: receptor_8
+* **exh_2_queries.csv**: receptor_8, receptor_2
+* **exh_3_queries.csv**: receptor_10, receptor_8, receptor_2
+
+
