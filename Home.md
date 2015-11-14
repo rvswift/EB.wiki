@@ -13,18 +13,3 @@ Typical use follows these steps:
 3. [Evaluate VS performance](Analyzing ensemble performance).
 
 4. Use the vetted, trained ensemble to perform a prospective screen.
-
-###Topics###
-The links below cover different aspects of using the application.
-
-* [Installation](https://github.com/rvswift/EB#installation)
-
-* [Basic usage](https://github.com/rvswift/EB#usage)
-
-* [Input](Input)
-
-* [Creating training and test sets](Creating training and test sets)
-
-* [Training ensembles](Training ensembles)
-
-* [Analyzing ensemble performance](Analyzing ensemble performance)
