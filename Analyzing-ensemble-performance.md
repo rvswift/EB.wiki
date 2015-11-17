@@ -64,6 +64,8 @@ To generate a table describing the performance of each ensemble, one or mores CS
 
 The file fh_stats.csv file is produced. It can be viewed using a spreadsheet editor. The results are shown below
 
+![](https://github.com/rvswift/EB/blob/master/images/fh_stats.png)
+
 The contents of each column are described below.
  * Ensemble name: The name of the ensemble, taken from the filenames specified by the --ensemble_list flat
  * AUC: The [AUC](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve) of the ROC curve. 
