@@ -78,6 +78,15 @@ The contents of each column are described below.
  * 95% CI: The 95% confidence interval of the ROC enrichment factor at a false positive fraction of 0.05.   
 
 ####Example 2: Compare the performance of two ensembles.
+To generate a table comparing the performance of each ensemble, exactly two CSV files that contain the ensemble(s) selected using either the [exhaustive](https://github.com/rvswift/EB/wiki/Exhaustive), [slow heuristic](https://github.com/rvswift/EB/wiki/Exhaustive) or [fast heuristic](https://github.com/rvswift/EB/wiki/Fast-heuristic) methods, along with an [input](https://github.com/rvswift/EB/wiki/Input) are required. Assume fh_1_queries.csv and fh_2_queries.csv contain two ensembles selected using the fast heuristic method ([generated here](https://github.com/rvswift/EB/wiki/Fast-heuristic#example)), their performance can be compared on the training_set (found [here](https://github.com/rvswift/EB/blob/master/data/training_set.csv)) using the following command
+
+    ensemblebuilder postanalysis --input ../training_set.csv --outname fh --ensemble_list fh_1_queries.csv fh_2_queries.csv --compare
+
+The file fh_diff_stats.csv is produced. It can be viewed using a spreadsheet editor. The results are shown below
+
+![](https://github.com/rvswift/EB/blob/master/images/fh_diff_stats.png)
+
+The contents of each column are described below.
 
 ####Example 3: Generate ROC plots of one or more input ensembles.
 
