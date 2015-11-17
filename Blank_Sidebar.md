@@ -1,1 +1,1 @@
-This is a blank
+[Installation] (https://github.com/rvswift/EB/wiki/Installation)
