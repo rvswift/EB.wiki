@@ -98,7 +98,7 @@ The contents of each column are described below.
 
 * 95% CI: The 95% confidence intervals of the differences
 
-*p-value: The one-sided p-values of the differences. 
+* p-value: The one-sided p-values of the differences. 
 
 ####Example 3: Generate ROC plots of one or more input ensembles.
 
