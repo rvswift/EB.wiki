@@ -2,7 +2,7 @@ After the ensemble builder application has been used to select several ensembles
 
 * Tables reporting AUC and ROC enrichment factors along with their associated confidence 95% intervals and maximum values.
 
-* Tables reporting the differences in AUC and ROC enrichment factors, between pairs of ensembles, along with their associate 95% confidence intervals and p-values.  
+* Tables reporting the differences in AUC and ROC enrichment factors, between pairs of ensembles, along with their associated 95% confidence intervals and p-values.  
 
 * PDF files illustrating ROC curves of the input ensembles and their constituent target conformations.
 
