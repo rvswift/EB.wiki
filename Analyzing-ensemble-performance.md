@@ -110,3 +110,10 @@ The PDF file, roc_fh_2_queries.pdf is generated. It can be opened using any pdf 
 ![](https://github.com/rvswift/EB/blob/master/images/roc.png)
 
 ####Example 4: Generate ROC data of one or more input ensembles
+To generate a CSV file with ROC data points, one or more CSV files that contain the ensembles selected using either the [exhaustive](https://github.com/rvswift/EB/wiki/Exhaustive), [slow heuristic](https://github.com/rvswift/EB/wiki/Exhaustive) or [fast heuristic](https://github.com/rvswift/EB/wiki/Fast-heuristic) methods, along with an [input](https://github.com/rvswift/EB/wiki/Input) are required. Assume fh_1_queries.csv and fh_2_queries.csv contain two ensembles selected using the fast heuristic method ([generated here](https://github.com/rvswift/EB/wiki/Fast-heuristic#example)), CSV files with ROC data points can be generated using the training_set (found [here](https://github.com/rvswift/EB/blob/master/data/training_set.csv)) using the following command
+
+    ensemblebuilder postanalysis --input ../training_set.csv --outname fh --ensemble_list fh_2_queries.csv --write_roc
+
+A directory named "ROC_DATA" will be generated, and a file named "fh_2_queries_roc.csv" can be found there. This file can be viewed using a spreadsheet program. The results are shown below
+
+![](https://github.com/rvswift/EB/blob/master/images/roc_data.png)
