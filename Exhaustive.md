@@ -27,7 +27,7 @@ The exhaustive method solves the [ensemble selection problem](https://github.com
 ####Command Line Flags
 **--input**: (Required) Example input can be found [here](https://github.com/rvswift/EB/blob/master/data/andr_merged.csv), and is described in greater detail [here](https://github.com/rvswift/EB/wiki/Input).
 
-**--outname**: (Required) CSV files that contain the composition of an optimally performing ensemble at a given size are produced. The names of these files have the form "prefix_#\_queries.csv". The --outname flag provides the prefix field, and _#_ is given by the ensemble size. For example, if --outname is set to "exh," then the best performing ensembles of size 1 through 3 will be written to the files exh_1_queries.csv, exh_2_queries.csv, exh_3_queries.csv.
+**--outname**: (Required) CSV files that contain the compositions of optimally performing ensembles at discrete sizes are produced. The names of these files have the form "prefix_#_queries.csv". The --outname flag provides the prefix field, and # is given by the ensemble size. For example, if --outname is set to "exh," then the best performing ensembles of size 1 through N will be written to the files exh_1_queries.csv, exh_2_queries.csv, ..., exh_N_queries.csv. The maximum ensemble size is determined by the --ensemble_size flag.
 
 **--ensemble_size**: (Required) Optimally performing ensembles up to the value given by --ensemble_size will be determined. For example, if --ensemble_size is set to 5, then optimally performing ensembles of size 1, 2, 3, 4, and 5 will be determined. 
 
