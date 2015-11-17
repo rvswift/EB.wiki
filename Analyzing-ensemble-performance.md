@@ -88,6 +88,18 @@ The file fh_diff_stats.csv is produced. It can be viewed using a spreadsheet edi
 
 The contents of each column are described below.
 
+ * column one: The first column contains the names of ROC derived classification performance metrics. AUC is the area under the ROC curve. E0.001, E0.01, and E0.05 are the ROC enrichment factors at false positive fractions of 0.001, 0.01, and 0.05. 
+
+ * fh_1_queries: Contains the values of the ROC derived classification performance metrics for the ensemble contained in the file fh_1_queries.csv.
+
+* fh_2_queries: Contains the values of the ROC derived classification performance metrics for the ensemble contained in the file fh_2_queries.csv.  
+
+* Difference: The difference between the performance values of each ensemble. The fh_2_queries values are subtracted from the fh_1_queries values. 
+
+* 95% CI: The 95% confidence intervals of the differences
+
+*p-value: The one-sided p-values of the differences. 
+
 ####Example 3: Generate ROC plots of one or more input ensembles.
 
 ####Example 4: Generate ROC data of one or more input ensembles
