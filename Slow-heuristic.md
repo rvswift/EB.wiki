@@ -34,7 +34,7 @@ The slow heuristic method solves the [ensemble selection problem](https://github
 ####Example
 To generate ensembles of size 1 through 2, optimized to produce the largest EF at a false positive fraction of 0.01, run the following command.
 
-    ensemblebuilder slowheuristic --input training_set.cv --outname sh --ensemble_size 3 --fpf 0.01
+    ensemblebuilder slowheuristic --input training_set.cv --outname sh --ensemble_size 2 --fpf 0.01
 
 If the command above is run with the example training set found here, which contains docking scores from 10 receptor conformations, 2 files (sh_1_queries.csv, and sh_2_queries.csv) should be produced.
 
