@@ -117,3 +117,11 @@ To generate a CSV file with ROC data points, one or more CSV files that contain 
 A directory named "ROC_DATA" will be generated, and a file named "fh_2_queries_roc.csv" can be found there. This file can be viewed using a spreadsheet program. The results are shown below
 
 ![](https://github.com/rvswift/EB/blob/master/images/roc_data.png)
+
+The contents of each column are described below.
+* id: Contains the unique alphanumeric columns of each compound.
+* score: The ensemble score of each column.
+* score source: The receptor conformation from which the ensemble score was taken.
+* status: The experimental status of the compound. A '1' denotes an active compound while a '0' denotes an inactive compound.
+* fpf: The false positive fraction of the compound.
+* tpf: The true positive fraction of the compound.
