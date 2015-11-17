@@ -13,3 +13,5 @@ Typical use follows these steps:
 3. [Evaluate VS performance](Analyzing ensemble performance).
 
 4. Use the vetted, trained ensemble to perform a prospective screen.
+
+Usage information can be found by following the links.
