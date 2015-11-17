@@ -78,7 +78,7 @@ The contents of each column are described below.
  * 95% CI: The 95% confidence interval of the ROC enrichment factor at a false positive fraction of 0.05.   
 
 ####Example 2: Compare the performance of two ensembles.
-To generate a table comparing the performance of each ensemble, exactly two CSV files that contain the ensemble(s) selected using either the [exhaustive](https://github.com/rvswift/EB/wiki/Exhaustive), [slow heuristic](https://github.com/rvswift/EB/wiki/Exhaustive) or [fast heuristic](https://github.com/rvswift/EB/wiki/Fast-heuristic) methods, along with an [input](https://github.com/rvswift/EB/wiki/Input) are required. Assume fh_1_queries.csv and fh_2_queries.csv contain two ensembles selected using the fast heuristic method ([generated here](https://github.com/rvswift/EB/wiki/Fast-heuristic#example)), their performance can be compared on the training_set (found [here](https://github.com/rvswift/EB/blob/master/data/training_set.csv)) using the following command
+To generate a table comparing the performance of each ensemble, exactly two CSV files that contain the ensembles selected using either the [exhaustive](https://github.com/rvswift/EB/wiki/Exhaustive), [slow heuristic](https://github.com/rvswift/EB/wiki/Exhaustive) or [fast heuristic](https://github.com/rvswift/EB/wiki/Fast-heuristic) methods, along with an [input](https://github.com/rvswift/EB/wiki/Input) are required. Assume fh_1_queries.csv and fh_2_queries.csv contain two ensembles selected using the fast heuristic method ([generated here](https://github.com/rvswift/EB/wiki/Fast-heuristic#example)), their performance can be compared on the training_set (found [here](https://github.com/rvswift/EB/blob/master/data/training_set.csv)) using the following command
 
     ensemblebuilder postanalysis --input ../training_set.csv --outname fh --ensemble_list fh_1_queries.csv fh_2_queries.csv --compare
 
@@ -101,5 +101,12 @@ The contents of each column are described below.
 * p-value: The one-sided p-values of the differences. 
 
 ####Example 3: Generate ROC plots of one or more input ensembles.
+To generate PDF files that contain ROC plots of each input ensemble, CSV files that contain the ensemble(s) selected using either the [exhaustive](https://github.com/rvswift/EB/wiki/Exhaustive), [slow heuristic](https://github.com/rvswift/EB/wiki/Exhaustive) or [fast heuristic](https://github.com/rvswift/EB/wiki/Fast-heuristic) methods, along with an [input](https://github.com/rvswift/EB/wiki/Input) are required. Assume fh_2_queries.csv contains a two-membered ensemble selected using the fast heuristic method ([generated here](https://github.com/rvswift/EB/wiki/Fast-heuristic#example)), the ROC curve describing it's performance on the training set found [here](https://github.com/rvswift/EB/blob/master/data/training_set.csv)) can be generated using the following command
+
+    ensemblebuilder postanalysis --input ../training_set.csv --outname roc --ensemble_list fh_2_queries.csv --plot
+
+The PDF file, roc_fh_2_queries.pdf is generated. It can be opened using any pdf viewer. The results are shown below
+
+![](https://github.com/rvswift/EB/blob/master/images/roc.png)
 
 ####Example 4: Generate ROC data of one or more input ensembles
